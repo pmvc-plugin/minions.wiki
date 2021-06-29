@@ -3,3 +3,14 @@
 toc::[]
 
 == Code example
+
+```
+$curl = \PMVC\plug('minions');
+$oCurl = $curl->get('http://tw.yahoo.com');
+$oCurlHash = $oCurl->getHash();
+$oCurlCacheObj = $curl->cache();
+$isCached = $oCurlCacheObj->hasCache($oCurlHash);
+if ($isCached) {
+  $oCurlCacheObj->purge($oCurlHash);
+}
+```
